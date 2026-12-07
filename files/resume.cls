@@ -84,7 +84,7 @@
   \sectionlineskip
   \hrule
   \begin{list}{}{
-    \setlength{\leftmargin}{1.5em}
+    \setlength{\leftmargin}{0em}
   }
   \item[]
 }{
@@ -110,8 +110,8 @@
   \vspace{0.5em}
 }
 
-\def\namesize{\huge}
+\def\namesize{\LARGE}
 \def\nameskip{\medskip}
 \def\addressskip{\smallskip}
-\def\sectionskip{\bigskip}
+\def\sectionskip{\medskip}
 \def\sectionlineskip{\medskip}
